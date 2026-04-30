@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ✨ BANNIÈRE HERO ✨ -->
-<img src="https://raw.githubusercontent.com/mechapizzai-lab/.github/main/profile/banner.svg" alt="MechaPizzAI - L'IA simple, rentable, pour toi" width="100%"/>
+<img src="https://raw.githubusercontent.com/mechapizzai-lab/mechapizzai-lab/banner.svg" alt="MechaPizzAI - L'IA simple, rentable, pour toi" width="100%"/>
 
 <br/>
 
